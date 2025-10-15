@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/USER/Documents/TP2%20Deep%20learning/mlruns/0/models/m-7f2e2892b2584a74a723b11e713fe405/artifacts
+creation_timestamp: 1760086400365
+experiment_id: '0'
+last_updated_timestamp: 1760086419275
+model_id: m-7f2e2892b2584a74a723b11e713fe405
+model_type: null
+name: mnist_model_Adam
+source_run_id: 2e08231a411c43e1b370229835a2849a
+status: 2
+status_message: null

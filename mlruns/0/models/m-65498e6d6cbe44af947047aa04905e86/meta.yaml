@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/USER/Documents/TP2%20Deep%20learning/mlruns/0/models/m-65498e6d6cbe44af947047aa04905e86/artifacts
+creation_timestamp: 1760523537152
+experiment_id: '0'
+last_updated_timestamp: 1760523551753
+model_id: m-65498e6d6cbe44af947047aa04905e86
+model_type: null
+name: mnist_model_RMSprop
+source_run_id: 0778596cc1b244ee9ed4ac55b91a4b02
+status: 2
+status_message: null

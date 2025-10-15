@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/USER/Documents/TP2%20Deep%20learning/mlruns/0/models/m-6ecad4caf54d4e629e960bb6d2a80e9d/artifacts
+creation_timestamp: 1760085979339
+experiment_id: '0'
+last_updated_timestamp: 1760086002747
+model_id: m-6ecad4caf54d4e629e960bb6d2a80e9d
+model_type: null
+name: mnist_model_SGD_with_momentum
+source_run_id: 1376ec19c537443ba41a4173720e4c8d
+status: 2
+status_message: null

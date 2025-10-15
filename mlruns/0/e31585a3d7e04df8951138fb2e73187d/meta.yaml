@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/USER/Documents/TP2%20Deep%20learning/mlruns/0/e31585a3d7e04df8951138fb2e73187d/artifacts
+end_time: 1760037176298
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e31585a3d7e04df8951138fb2e73187d
+run_name: languid-boar-785
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760037175366
+status: 4
+tags: []
+user_id: USER

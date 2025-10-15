@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/USER/Documents/TP2%20Deep%20learning/mlruns/0/2e57c9845f9f454395b39a72d6cecc28/artifacts
+end_time: 1760086102475
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 2e57c9845f9f454395b39a72d6cecc28
+run_name: Optimizer_Comparison_Adam
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760086048336
+status: 3
+tags: []
+user_id: USER

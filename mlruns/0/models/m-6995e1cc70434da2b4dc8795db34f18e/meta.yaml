@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/USER/Documents/TP2%20Deep%20learning/mlruns/0/models/m-6995e1cc70434da2b4dc8795db34f18e/artifacts
+creation_timestamp: 1760033790371
+experiment_id: '0'
+last_updated_timestamp: 1760033814158
+model_id: m-6995e1cc70434da2b4dc8795db34f18e
+model_type: null
+name: mnist-model
+source_run_id: 96aa08de0243429fab1bd576bc1cc296
+status: 2
+status_message: null

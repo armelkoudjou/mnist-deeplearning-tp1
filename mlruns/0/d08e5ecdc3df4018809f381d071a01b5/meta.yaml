@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/USER/Documents/TP2%20Deep%20learning/mlruns/0/d08e5ecdc3df4018809f381d071a01b5/artifacts
+end_time: 1760523505196
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d08e5ecdc3df4018809f381d071a01b5
+run_name: Optimizer_Comparison_SGD_with_momentum
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760523463473
+status: 3
+tags: []
+user_id: USER

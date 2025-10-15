@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/USER/Documents/TP2%20Deep%20learning/mlruns/0/32f200cb556b4eac86651e5c827d0791/artifacts
+end_time: 1760033289535
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 32f200cb556b4eac86651e5c827d0791
+run_name: resilient-goat-88
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760033288403
+status: 4
+tags: []
+user_id: USER

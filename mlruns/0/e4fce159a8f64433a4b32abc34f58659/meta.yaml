@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/USER/Documents/TP2%20Deep%20learning/mlruns/0/e4fce159a8f64433a4b32abc34f58659/artifacts
+end_time: 1760086048316
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e4fce159a8f64433a4b32abc34f58659
+run_name: Optimizer_Comparison_RMSprop
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760086002819
+status: 3
+tags: []
+user_id: USER
